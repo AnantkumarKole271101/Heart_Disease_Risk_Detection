@@ -3,5 +3,5 @@ pandas
 matplotlib
 seaborn
 scikit-learn
-
+gunicorn==23.0.0
 kagglehub
